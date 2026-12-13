@@ -1,0 +1,8 @@
+{
+  "name": "Şampiyonlar Ligi Simülatörü",
+  "description": "Güncel Avrupa kulüp kadroları, eleme turları, canlı kura çekimi, 36 takımlı lig etabı, otomatik haftalık fikstür simülasyonu, oyuncu istatistikleri ve detaylı maç analizleri sunan UEFA Şampiyonlar Ligi futbol simülasyon oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
